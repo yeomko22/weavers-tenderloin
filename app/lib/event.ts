@@ -30,12 +30,12 @@ export const CHEF = {
     "4cm는 타협하지 않았습니다. 2027년 1월의 금요일 밤, 제가 가장 자신 있는 안심 한 덩어리를 열 분 앞에서 직접 썰어 드리겠습니다. 배는 비우고, 목은 풀고 오세요.",
 };
 
-import burrata from "../../public/images/menu/1-burrata.jpg";
-import steak from "../../public/images/menu/2-steak.jpg";
-import potato from "../../public/images/menu/3-potato.jpg";
-import mala from "../../public/images/menu/4-mala.jpg";
-import carbonara from "../../public/images/menu/5-carbonara.jpg";
-import cremeBrulee from "../../public/images/menu/6-creme-brulee.jpg";
+import burrata from "../../public/images/menu/1-burrata.webp";
+import steak from "../../public/images/menu/2-steak.webp";
+import potato from "../../public/images/menu/3-potato.webp";
+import mala from "../../public/images/menu/4-mala.webp";
+import carbonara from "../../public/images/menu/5-carbonara.webp";
+import cremeBrulee from "../../public/images/menu/6-creme-brulee.webp";
 
 export const COURSES = [
   { name: "부라타 치즈 샐러드", note: "가볍게 입맛을 여는 첫 접시", image: burrata },
@@ -64,6 +64,13 @@ export const REVIEWS = [
   { text: "고기 굽는 소리만 들어도 오길 잘했다 싶었어요.", author: "최○○", rating: 5 },
   { text: "칼질하는 모습이 거의 공연이었습니다.", author: "정○○", rating: 4.5 },
   { text: "배불러서 노래를 못 부를 줄 알았는데 다 불렀어요.", author: "한○○", rating: 5 },
+];
+
+// 쉐프의 단호한 FAQ. 답변은 짧고 단호하게.
+export const FAQ = [
+  { q: "웰던으로 구워주실 수 있나요?", a: "안 됩니다." },
+  { q: "안심 대신 등심으로 바꿀 수 있나요?", a: "행사 이름을 다시 읽어주세요." },
+  { q: "카르보나라에 크림이 들어가나요?", a: "크림이 들어간 건 카르보나라가 아닙니다." },
 ];
 
 export const NOTICES = [

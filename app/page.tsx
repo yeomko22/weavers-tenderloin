@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Image from "next/image";
-import poster from "../public/images/poster.jpg";
-import chefFace from "../public/images/chef-face.jpg";
+import poster from "../public/images/poster.webp";
+import chefFace from "../public/images/chef-face.webp";
 import ReviewMarquee from "./components/ReviewMarquee";
 import EarlyBirdCountdown from "./components/EarlyBirdCountdown";
 import {
@@ -16,6 +16,7 @@ import {
     COURSES,
     EARLY_BIRD,
     EVENT,
+    FAQ,
     NOTICES,
     STAGES,
     won,
@@ -168,6 +169,28 @@ export default function Home() {
                         {CHEF.message}
                     </blockquote>
                 </div>
+            </section>
+
+            {/* 쉐프의 단호한 FAQ */}
+            <section className="px-6 py-12">
+                <SectionTitle eyebrow="FAQ">쉐프의 단호한 FAQ</SectionTitle>
+                <dl className="space-y-3">
+                    {FAQ.map((f) => (
+                        <div
+                            key={f.q}
+                            className="rounded-2xl border border-white/10 bg-night-soft p-5"
+                        >
+                            <dt className="text-[15px] text-cream/70">
+                                <span className="mr-2 font-display text-amber">Q.</span>
+                                {f.q}
+                            </dt>
+                            <dd className="mt-3 text-lg font-bold">
+                                <span className="mr-2 font-display neon-pink">A.</span>
+                                {f.a}
+                            </dd>
+                        </div>
+                    ))}
+                </dl>
             </section>
 
             {/* 초대 무대 */}
