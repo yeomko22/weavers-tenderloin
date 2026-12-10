@@ -35,7 +35,9 @@ import steak from "../../public/images/menu/2-steak.webp";
 import potato from "../../public/images/menu/3-potato.webp";
 import mala from "../../public/images/menu/4-mala.webp";
 import carbonara from "../../public/images/menu/5-carbonara.webp";
-import cremeBrulee from "../../public/images/menu/6-creme-brulee.webp";
+import briePasta from "../../public/images/menu/6-brie-pasta.webp";
+import lasagna from "../../public/images/menu/7-lasagna.webp";
+import cremeBrulee from "../../public/images/menu/8-creme-brulee.webp";
 
 export const COURSES = [
   { name: "부라타 치즈 샐러드", note: "가볍게 입맛을 여는 첫 접시", image: burrata },
@@ -43,12 +45,15 @@ export const COURSES = [
   { name: "매쉬드 포테이토와 구운 야채", note: "스테이크의 든든한 짝", image: potato },
   { name: "자투리 고기 마라샹궈", note: "남김없이, 얼얼하게", image: mala },
   { name: "시그니처 명란 카르보나라", note: "쉐프의 시그니처", image: carbonara },
+  { name: "브리치즈 파스타", note: "녹아내린 브리의 고소함", image: briePasta },
+  { name: "라자냐", note: "겹겹이 쌓은 든든함", image: lasagna },
   { name: "크림 브륄레", note: "톡 깨뜨리는 달콤한 마무리", image: cremeBrulee },
 ];
 
 export const STAGES = [
   { song: "바보에게 바보가", singer: "Mugeol Cho" },
   { song: "다시 만난 세계", singer: "Yena Song" },
+  { song: "Shake it", singer: "Wish Lee" },
   // 곡과 가수는 당일 공개합니다. 화면에서는 물음표 아이콘과 점선 테두리로 표시됩니다.
   { song: "당일 공개", singer: "비밀 초대 가수", secret: true },
 ];
