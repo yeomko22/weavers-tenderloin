@@ -119,13 +119,23 @@ export default function Home() {
                             }`}
                         >
                             <div className="relative shrink-0">
-                                <Image
-                                    src={c.image}
-                                    alt={c.name}
-                                    sizes="80px"
-                                    placeholder="blur"
-                                    className="size-20 rounded-xl object-cover"
-                                />
+                                {c.image ? (
+                                    <Image
+                                        src={c.image}
+                                        alt={c.name}
+                                        sizes="80px"
+                                        placeholder="blur"
+                                        className="size-20 rounded-xl object-cover"
+                                    />
+                                ) : (
+                                    // 사진이 아직 없는 메뉴는 자리만 잡아 둡니다.
+                                    <div
+                                        aria-hidden
+                                        className="flex size-20 items-center justify-center rounded-xl border border-dashed border-amber/40 bg-night text-2xl text-amber/70"
+                                    >
+                                        ?
+                                    </div>
+                                )}
                                 <span className="absolute -left-2 -top-2 flex size-7 items-center justify-center rounded-full bg-night font-display text-sm text-amber ring-1 ring-amber/60 tabular-nums">
                                     {String(i + 1).padStart(2, "0")}
                                 </span>
